@@ -6,7 +6,7 @@ A small launcher for **Minecraft: Java Edition**, for groups of friends who run 
   ([authlib-injector](https://github.com/yushijinhun/authlib-injector) API, for example [Drasl](https://github.com/unmojang/drasl)).
 - A community website sets everything up with one link: login server, servers in Multiplayer, and (optionally) where error reports go.
 - Downloads the game and the right **Java** from Mojang's official servers. Nothing else to install.
-- About 10 MB, built with [Tauri](https://tauri.app). Romanian and English.
+- About 3 MB on Windows, built with [Tauri](https://tauri.app). Romanian and English.
 
 Block Launcher is not affiliated with Mojang or Microsoft. "Minecraft" is a trademark of Mojang Synergies AB.
 
@@ -62,10 +62,20 @@ tools/build.sh windows   # Windows installer (MinGW cross-build)
 Releases are built by GitHub Actions (`.github/workflows/release.yml`) when a `v*` tag is pushed.
 Automatic updates come from this repository's releases and are verified with the Tauri updater key.
 
+## Download
+
+Get the installer from the [latest release](https://github.com/blklnch/block-launcher/releases/latest).
+
+## Code signing
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+See the [code signing policy](CODE_SIGNING.md).
+
 ## Privacy
 
 The launcher talks only to Mojang/Microsoft, to authlib-injector's download site (once), to the update feed of this
-repository, and to the community you chose. Your account is stored in your own app-data folder.
+repository, and to the community you chose. It sends nothing to the project maintainers. Your account is stored in
+your own app-data folder.
 
 ## License
 
