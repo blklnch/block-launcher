@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <title>Block Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="lang" aria-label="Language">
+    <button class="lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="ro">RO</button>
+  </nav>
+  <main>
+    <h1>Block Launcher</h1>
+    <p id="community" class="community" hidden></p>
+
+    <div id="update" class="update" hidden>
+      <p><span data-i18n="ui.updateAvailable"></span> <strong id="update-version"></strong></p>
+      <div class="update-buttons">
+        <button id="update-install" class="primary small" data-i18n="ui.update"></button>
+        <button id="update-cancel" class="secondary small" data-i18n="ui.cancel"></button>
+      </div>
+    </div>
+
+    <section id="signed-out">
+      <form id="login-form" hidden>
+        <input id="username" type="text" data-i18n-placeholder="ui.username" autocomplete="username" required>
+        <input id="password" type="password" data-i18n-placeholder="ui.password" autocomplete="current-password" required>
+        <button id="login-submit" type="submit" class="primary" data-i18n="ui.login"></button>
+        <p class="switch"><span data-i18n="ui.noAccount"></span> <button id="open-site" class="link" type="button" data-i18n="ui.createOnSite"></button></p>
+      </form>
+      <p id="no-community" class="notice" data-i18n="ui.noCommunity" hidden></p>
+      <div id="divider" class="divider" hidden><span data-i18n="ui.or"></span></div>
+      <button id="ms-login" class="secondary" data-i18n="ui.microsoft"></button>
+    </section>
+
+    <section id="signed-in" hidden>
+      <p class="account"><span data-i18n="ui.signedInAs"></span> <strong id="name"></strong>
+        <button id="logout" class="link" data-i18n="ui.signOut"></button></p>
+      <label for="version" data-i18n="ui.version"></label>
+      <select id="version"></select>
+      <button id="play" class="primary play" data-i18n="ui.play"></button>
+    </section>
+
+    <div id="status" hidden>
+      <div class="bar"><div id="bar-fill"></div></div>
+      <p id="status-text"></p>
+    </div>
+
+    <p id="error" class="error" hidden></p>
+  </main>
+  <footer>
+    <span id="app-version" class="version"></span> ·
+    <button id="check-update" class="link" data-i18n="ui.checkUpdates"></button> ·
+    <button id="folder" class="link" data-i18n="ui.openFolder"></button>
+    <p id="update-msg" class="version" hidden></p>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
