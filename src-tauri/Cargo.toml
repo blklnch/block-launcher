@@ -1,6 +1,6 @@
 [package]
 name = "block-launcher"
-version = "2.0.0"
+version = "2.0.1"
 description = "A small launcher for Minecraft: Java Edition"
 edition = "2021"
 default-run = "block-launcher"

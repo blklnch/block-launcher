@@ -29,7 +29,7 @@ jobs:
       TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
       TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.os == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
@@ -54,4 +54,4 @@ jobs:
           releaseName: Block Launcher ${{ github.ref_name }}
           releaseDraft: true
           includeUpdaterJson: true
-          args: ${{ matrix.args }} --config {"bundle":{"createUpdaterArtifacts":true}}
+          args: ${{ matrix.args }} --config {"bundle":{"createUpdaterArtifacts":true},"plugins":{"updater":{"pubkey":"${{ vars.UPDATER_PUBKEY }}"}}}
