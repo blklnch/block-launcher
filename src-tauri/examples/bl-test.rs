@@ -1,4 +1,4 @@
-//! Test tool: does what PLAY does, without the window, then waits for a line in the game log.
+//! Test tool (cargo run --release --example bl-test -- ...): does what PLAY does, without the window, then waits for a line in the game log.
 //!   bl-test --data DIR --version 1.21.4 --auth-url URL --user NAME --password PASS
 //!           [--server host:port] [--expect "text"] [--timeout 300] [--config URL --code CODE]
 //! With --config/--code it signs in like a link from a website would.
